@@ -3,11 +3,21 @@ from aiogram import Bot, Dispatcher, types
 from aiogram.types import Message
 from aiogram.utils.keyboard import ReplyKeyboardBuilder
 
-TOKEN = "YOUR_TOKEN"
+TOKEN = "8547165401:AAHZ7cK3dNf1POpfhYpeO2Zg8X6VUnaSQHY"
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
+
+MEDIA = {
+    "warcraft": {
+        "Нужно больше золота": "media/warcraft/Need more gold.mp3",
+        "Свежее Мясо": "media/warcraft/Fresh meat.mp3",
+    },
+    "tf2": {
+        "Звук крита": "media/tf2/crit.mp3",
+    }
+}
 
 def main_menu():
     kb = ReplyKeyboardBuilder()
